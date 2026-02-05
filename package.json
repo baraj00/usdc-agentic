@@ -1,0 +1,27 @@
+{
+  "name": "usdc-agentic-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-env.js",
+    "env:fix": "node scripts/promote-env.js",
+    "status": "node scripts/status.js",
+    "fund": "node scripts/fund.js",
+    "send:usdc": "node scripts/send-usdc.js",
+    "deploy": "node scripts/deploy.js",
+    "complete": "node scripts/complete.js",
+    "proof": "node scripts/proof.js",
+    "client": "node scripts/client.js",
+    "worker": "node scripts/worker.js",
+    "live": "node scripts/live.js",
+    "telegram:bot": "node scripts/telegram-claw-bot.js",
+    "codegen:telegram": "node -e \"import('./scripts/codegen-telegram-bot.js').then(m=>console.log(m.generateTelegramBotCode({keyword:process.env.TELEGRAM_KEYWORD||'open',reward:Number(process.env.TELEGRAM_REWARD||'1')}).code))\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "grammy": "^1.39.3",
+    "solc": "^0.8.23"
+  }
+}

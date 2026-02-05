@@ -1,0 +1,28 @@
+{
+  "users": {
+    "100000": {
+      "claw": 2,
+      "username": "dry_user_0",
+      "firstName": "Dry",
+      "lastName": "Run",
+      "lastSeen": "2026-02-05T01:10:43.833Z",
+      "hits": 2
+    },
+    "100001": {
+      "claw": 2,
+      "username": "dry_user_1",
+      "firstName": "Dry",
+      "lastName": "Run",
+      "lastSeen": "2026-02-05T01:10:43.833Z",
+      "hits": 2
+    },
+    "100002": {
+      "claw": 2,
+      "username": "dry_user_2",
+      "firstName": "Dry",
+      "lastName": "Run",
+      "lastSeen": "2026-02-05T01:10:43.833Z",
+      "hits": 2
+    }
+  }
+}

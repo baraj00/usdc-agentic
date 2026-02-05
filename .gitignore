@@ -1,0 +1,16 @@
+node_modules/
+.env
+clawd.log
+clawd-error.log
+.clawd/
+PROJECT_PLAN.md
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local off-chain mission deliveries
+deliveries/
+
+# per-run live demo artifacts
+runs/
